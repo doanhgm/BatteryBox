@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Viền khung đặc trưng chuỗi Box -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,24 L78,24 Q84,24 84,30 L84,78 Q84,84 78,84 L30,84 Q24,84 24,78 L24,30 Q24,24 30,24 Z"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.55"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Cực dương viên pin -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M47,30 L61,30 L61,34 L47,34 Z" />
+
+    <!-- Thân viên pin -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M38,35 L70,35 Q73,35 73,38 L73,74 Q73,77 70,77 L38,77 Q35,77 35,74 L35,38 Q35,35 38,35 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#E2E8F0" />
+
+    <!-- Mức nạp ước lượng -->
+    <path
+        android:fillAlpha="0.88"
+        android:fillColor="#10B981"
+        android:pathData="M39,47 L69,47 L69,73 L39,73 Z" />
+
+    <!-- Tia sét trung tâm -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M56,41 L46,58 L54,58 L52,71 L62,54 L54,54 Z" />
+</vector>
